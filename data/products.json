@@ -3263,8 +3263,8 @@
       "Many modern motherboards no longer include an LPT port, yet thousands of industrial and professional devices still depend on parallel communication. This PCIe adapter provides a dedicated DB25 parallel port, allowing continued use of legacy hardware without replacing existing equipment.",
       "Designed for environments where reliable parallel communication remains essential."
     ],
-    "price": null,
-    "stock": "out_of_stock",
+    "price": 719,
+    "stock": "in_stock",
     "cardFeatures": [
       "1 × DB25 Parallel (LPT) Port",
       "WCH382 Controller Chipset",
@@ -3303,18 +3303,6 @@
         ]
       }
     ],
-    "amazonUrl": "https://amzn.in/d/0gnNiewW",
-    "filterGroup": "Parallel",
-    "images": [
-      "/products/pcie-parallel-lpt-adapter-card/generated/pc-build.jpg",
-      "/products/pcie-parallel-lpt-adapter-card/1.jpg",
-      "/products/pcie-parallel-lpt-adapter-card/2.jpg"
-    ],
-    "rating": {
-      "value": 4,
-      "count": 5
-    },
-    "reviews": [],
     "useCases": [
       "Dot Matrix Printers",
       "Label Printers",
@@ -3331,7 +3319,19 @@
       "Industrial Computers",
       "Rackmount Systems",
       "Small Form Factor PCs"
-    ]
+    ],
+    "amazonUrl": "https://amzn.in/d/0gnNiewW",
+    "images": [
+      "/products/pcie-parallel-lpt-adapter-card/generated/pc-build.jpg",
+      "/products/pcie-parallel-lpt-adapter-card/1.jpg",
+      "/products/pcie-parallel-lpt-adapter-card/2.jpg"
+    ],
+    "rating": {
+      "value": 4,
+      "count": 5
+    },
+    "reviews": [],
+    "filterGroup": "Parallel"
   },
   {
     "slug": "pcie-7-port-usb-3-0-expansion-card",
